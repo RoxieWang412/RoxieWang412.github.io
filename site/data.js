@@ -1,6 +1,31 @@
 window.PORTFOLIO = {
   "projects": [
     {
+      "id": "red-ribbon-centre",
+      "group": "design",
+      "category": "design",
+      "title": "Red Ribbon Centre",
+      "label": "Health promotion / Original character IP",
+      "note": "用圖像與角色，讓健康訊息更容易靠近。",
+      "image": "rrc-cover.png",
+      "gallery": [
+        "rrc-cover.png"
+      ],
+      "year": "暑期實習 · 紅絲帶中心",
+      "description": "這組作品來自我在紅絲帶中心的暑期實習。面對不同受眾、服務內容與使用場景，我把團隊提供的文字轉化為宣傳單張、角色圖形、包裝、海報與數碼物料。重點是在保留健康訊息準確性與機構識別的同時，建立清楚的閱讀層次，以及較親切的視覺語氣。",
+      "role": "健康推廣視覺設計 / 原創角色 IP / 插畫與圖標 / 資訊編排 / 印刷及數碼版面 / 網頁設計協作",
+      "extra": "內容文字由中心／團隊提供；我的工作是原創角色、插畫、視覺設計、排版及應用延展。下方按實習總結整理完成稿、發展過程及包裝效果圖。",
+      "designTypes": [
+        "信息设计",
+        "海报设计",
+        "包装设计",
+        "插画设计"
+      ],
+      "coverRatio": 1.1613924050632911,
+      "featuredOrder": -100,
+      "internship": true
+    },
+    {
       "id": "xiaomi",
       "group": "design",
       "category": "design",

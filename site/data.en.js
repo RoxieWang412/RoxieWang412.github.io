@@ -1,6 +1,31 @@
 window.PORTFOLIO = {
   "projects": [
     {
+      "id": "red-ribbon-centre",
+      "group": "design",
+      "category": "design",
+      "title": "Red Ribbon Centre",
+      "label": "Health promotion / Original character IP",
+      "note": "Making health messages more approachable through illustration and character design.",
+      "image": "rrc-cover.png",
+      "gallery": [
+        "rrc-cover.png"
+      ],
+      "year": "Summer internship · Red Ribbon Centre",
+      "description": "Created during my summer internship at the Red Ribbon Centre, this body of work translates team-supplied copy into leaflets, character graphics, packaging, posters and digital materials. Across different audiences and settings, I focused on clear reading hierarchies and an approachable visual tone, while keeping the work aligned with public health messaging and organisational branding.",
+      "role": "Health promotion design / Original character IP / Illustration and icons / Information layout / Print and digital artwork / Web design collaboration",
+      "extra": "The centre/team supplied the written content. My contribution covered original characters, illustration, visual design, layout and applications. Final artwork, development studies and packaging mockups are organised below using the internship summary as a guide.",
+      "designTypes": [
+        "信息设计",
+        "海报设计",
+        "包装设计",
+        "插画设计"
+      ],
+      "coverRatio": 1.1613924050632911,
+      "featuredOrder": -100,
+      "internship": true
+    },
+    {
       "id": "xiaomi",
       "group": "design",
       "category": "design",
