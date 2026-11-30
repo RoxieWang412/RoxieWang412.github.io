@@ -64,61 +64,76 @@ window.RRC_CASEFILE = {
               "caption": {
                 "zh": "原創角色的造型與色彩發展",
                 "en": "Original character shape and colour development"
-              }
+              },
+              "display": "compact"
             },
             {
               "file": "rrc-ip-poses.webp",
               "caption": {
                 "zh": "同一角色的輪廓、姿態與表情測試",
                 "en": "Silhouette, pose and expression studies for one character"
+              },
+              "display": "small"
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "有帽子版 / 情境姿勢與角色配件",
+            "en": "With hats / Situational poses and character details"
+          },
+          "text": {
+            "zh": "這一版保留角色的帽子造型，透過不同顏色、表情、手勢和道具展開多種情境。共通的帽子輪廓把角色連成同一個家族，動作與細節則配合不同的訊息需要。",
+            "en": "This version retains the characters’ hat shapes, exploring different situations through colour, expressions, gestures and props. The shared hat silhouette connects the family, while poses and details adapt to different messages."
+          },
+          "layout": "character-sheet",
+          "images": [
+            {
+              "file": "rrc-ip-hats.webp",
+              "caption": {
+                "zh": "原創角色系列 / 有帽子版：情境姿勢與角色配件",
+                "en": "Original character series / With hats: situational poses and character details"
               }
             }
           ]
         },
         {
           "title": {
-            "zh": "動作與表情：讓角色可以陪伴不同訊息。",
-            "en": "Poses and expressions: characters with different communication roles."
+            "zh": "無帽子版 / 表情、手勢與貼紙應用",
+            "en": "Without hats / Expressions, gestures and sticker applications"
           },
           "text": {
-            "zh": "我把角色延伸為揮手、攜帶物件、對話、組合出現等狀態，並比較有頭部配件和較簡化的版本。它們可以用於貼紙式圖形、單張角落、服務提示及社交媒體，讓每次應用保留同一套語氣，同時配合當下的資訊需要。",
-            "en": "I extended the characters into waving, object-carrying, conversational and group poses, comparing versions with head details against simpler alternatives. These graphics can support sticker applications, leaflet corners, service prompts and social posts, retaining a consistent tone while adapting to each message."
+            "zh": "這一版是同一套原創角色的無帽子版本。角色保留圓潤身形、五官與細線四肢，透過表情、手勢、道具和組合變化，形成可用於貼紙與宣傳物料的圖形。它與有帽子版是兩組並列的造型選擇。",
+            "en": "This is the version of the original character family without hats. Rounded bodies, facial features and fine-line limbs remain, while expressions, gestures, props and groups create graphics for stickers and promotional materials. It sits alongside the version with hats as a distinct character treatment."
           },
-          "points": [
-            {
-              "zh": "共通元素：圓潤身形、簡潔五官、細線四肢。",
-              "en": "Shared elements: rounded bodies, simple faces and fine-line limbs."
-            },
-            {
-              "zh": "可變元素：色彩、頭部配件、表情、手勢與道具。",
-              "en": "Variable elements: colour, head details, expressions, gestures and props."
-            },
-            {
-              "zh": "延展方式：單個角色、角色組合與貼紙式圖形。",
-              "en": "Applications: individual characters, groups and sticker-like graphics."
-            }
-          ],
+          "layout": "character-sheet",
           "images": [
-            {
-              "file": "rrc-ip-hats.webp",
-              "caption": {
-                "zh": "原創角色家族 / 頭部造型與不同情境",
-                "en": "Original character family / Head details and situational poses"
-              }
-            },
             {
               "file": "rrc-ip-expressions.webp",
               "caption": {
-                "zh": "簡化版本 / 表情、手勢與貼紙應用語彙",
-                "en": "Simplified versions / Expressions, gestures and sticker vocabulary"
+                "zh": "原創角色系列 / 無帽子版：表情、手勢與貼紙應用",
+                "en": "Original character series / Without hats: expressions, gestures and sticker applications"
               }
-            },
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "角色延展 / 動作與情緒",
+            "en": "Character applications / Movement and mood"
+          },
+          "text": {
+            "zh": "在角色系統之上，動作與情緒可以進一步配合不同訊息。這組圖形以較小的比例呈現，作為角色應用的細節補充。",
+            "en": "Movement and mood provide further ways to adapt the character system to a message. This smaller graphic is presented as a supporting detail of the character applications."
+          },
+          "images": [
             {
               "file": "rrc-ip-music.webp",
               "caption": {
                 "zh": "角色動態與情緒的延展",
                 "en": "Extending the characters through movement and mood"
-              }
+              },
+              "display": "small"
             }
           ]
         }
@@ -160,7 +175,7 @@ window.RRC_CASEFILE = {
           ],
           "images": [
             {
-              "file": "rrc-hiv-test-zh.webp",
+              "file": "rrc-hiv-test-zh-revised.webp",
               "caption": {
                 "zh": "HIV 檢測單張 / 中文完成版",
                 "en": "HIV testing leaflet / Final Chinese artwork"
@@ -175,6 +190,7 @@ window.RRC_CASEFILE = {
             },
             {
               "file": "rrc-test-device.webp",
+              "display": "narrow",
               "caption": {
                 "zh": "檢測器具圖形 / 原創視覺素材",
                 "en": "Testing-device illustrations / Original visual assets"
@@ -192,7 +208,8 @@ window.RRC_CASEFILE = {
               "caption": {
                 "zh": "U=U 的視覺組合",
                 "en": "Visual construction of the U=U graphic"
-              }
+              },
+              "display": "compact"
             }
           ]
         },
@@ -225,7 +242,8 @@ window.RRC_CASEFILE = {
               "caption": {
                 "zh": "由 U=U 字形到人物化圖形的發展",
                 "en": "Development from U=U lettering to a character-like graphic"
-              }
+              },
+              "display": "small"
             }
           ]
         },
@@ -284,14 +302,16 @@ window.RRC_CASEFILE = {
               "caption": {
                 "zh": "人物、藥物及微觀形態的封面插畫",
                 "en": "Cover illustration combining a figure, medication-related imagery and microscopic forms"
-              }
+              },
+              "display": "narrow"
             },
             {
               "file": "rrc-tpc-symbols.webp",
               "caption": {
                 "zh": "微觀圖形的簡化與配色發展",
                 "en": "Simplification and colour development of microscopic graphics"
-              }
+              },
+              "display": "compact"
             }
           ]
         }
@@ -327,21 +347,24 @@ window.RRC_CASEFILE = {
               "caption": {
                 "zh": "日曆圖標 / 配色與細節的版本比較",
                 "en": "Calendar icons / Colour and detail studies"
-              }
+              },
+              "display": "small"
             },
             {
               "file": "rrc-calendar-icons.webp",
               "caption": {
                 "zh": "日曆圖標 / 完成的視覺組合",
                 "en": "Calendar icons / Developed visual set"
-              }
+              },
+              "display": "small"
             },
             {
               "file": "rrc-calendar-application.webp",
               "caption": {
                 "zh": "圖標放入網頁日曆的應用效果",
                 "en": "Calendar mockup showing the icons in context"
-              }
+              },
+              "display": "narrow"
             }
           ]
         }
@@ -350,7 +373,7 @@ window.RRC_CASEFILE = {
     {
       "id": "multilingual",
       "label": {
-        "zh": "多語言受眾插畫",
+        "zh": "多語言受眾圖形",
         "en": "Multilingual audience graphics"
       },
       "title": {
@@ -358,8 +381,8 @@ window.RRC_CASEFILE = {
         "en": "Making room for different people in the image."
       },
       "intro": {
-        "zh": "這組人物圖形對應多語言受眾的健康推廣內容。我以一致的扁平畫法與人物比例，配合不同的服飾、髮型與色彩，讓角色既有差異，也能組成同一套視覺系統。",
-        "en": "These character graphics support health promotion content for multilingual audiences. A consistent flat illustration style and shared proportions accommodate different clothing, hairstyles and colours, allowing individual variation within one visual system."
+        "zh": "這組人物圖形與社區肖像海報屬於同一組多語言受眾推廣設計。我以一致的扁平畫法與人物比例，配合不同服飾、髮型和色彩；再把人物群像放進紅絲帶形態之中，延伸為世界愛滋病日的社區肖像海報。",
+        "en": "The character graphics and community portrait poster form one body of work for multilingual audiences. A consistent flat illustration style and shared proportions accommodate different clothing, hairstyles and colours. The ensemble then appears within a red-ribbon form in the World AIDS Day community portrait poster."
       },
       "blocks": [
         {
@@ -377,7 +400,8 @@ window.RRC_CASEFILE = {
               "caption": {
                 "zh": "多語言健康推廣 / 人物群像原圖",
                 "en": "Multilingual health promotion / Original character ensemble"
-              }
+              },
+              "display": "compact"
             },
             {
               "file": "rrc-people-information.webp",
@@ -398,9 +422,30 @@ window.RRC_CASEFILE = {
               "caption": {
                 "zh": "人物與不同訊息情境的圖形組合",
                 "en": "Characters combined with contextual message graphics"
-              }
+              },
+              "display": "compact"
             }
           ]
+        },
+        {
+          "title": {
+            "zh": "從人物群像到社區肖像海報",
+            "en": "From the character ensemble to a community portrait poster"
+          },
+          "text": {
+            "zh": "人物群像被放進較大的紅絲帶形態之中，將個別角色組成一個整體。較集中的人物密度與上方的標題形成兩個清楚層次：先看見人，再閱讀主題。這也把多語言受眾插畫與活動物料連起來。",
+            "en": "The character ensemble sits within a larger red-ribbon form, bringing the individual figures into one composition. The concentrated group and the heading above create two levels of attention: people first, then the theme. It also connects the multilingual illustrations to campaign materials."
+          },
+          "images": [
+            {
+              "file": "rrc-wad-community.webp",
+              "caption": {
+                "zh": "多語言受眾推廣 / 世界愛滋病日社區肖像海報",
+                "en": "Multilingual audience campaign / World AIDS Day community portrait poster"
+              }
+            }
+          ],
+          "layout": "community-poster"
         }
       ]
     },
@@ -486,50 +531,16 @@ window.RRC_CASEFILE = {
               "caption": {
                 "zh": "避孕套包裝 / 正反面效果圖",
                 "en": "Condom pack / Front and reverse mockup"
-              }
+              },
+              "display": "compact"
             },
             {
               "file": "rrc-lubricant-mockup.webp",
               "caption": {
                 "zh": "潤滑劑包裝 / 正反面效果圖",
                 "en": "Lubricant pack / Front and reverse mockup"
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "social",
-      "label": {
-        "zh": "IG Story 與數碼延展",
-        "en": "IG Story & digital outreach"
-      },
-      "title": {
-        "zh": "把原創角色，帶進可以參與的提問。",
-        "en": "Bringing the characters into a participatory prompt."
-      },
-      "intro": {
-        "zh": "IG Story 以直式畫面和簡短問題承接世界愛滋病日主題。它延續單張中的原創角色，把不同選項與角色動作放在一起，讓資訊接觸由單向觀看轉向較輕巧的參與邀請。",
-        "en": "The vertical IG Story combines the World AIDS Day theme with a short question. Original characters from the leaflet system accompany the options, turning the visual from a one-way message into a lightweight invitation to participate."
-      },
-      "blocks": [
-        {
-          "title": {
-            "zh": "直式構圖 / 主題、問題、選項。",
-            "en": "Vertical composition / Theme, question, options."
-          },
-          "text": {
-            "zh": "我把主題與紅絲帶放在上方，提問置於中段，再把角色和選項留在較容易逐項觀看的位置。粉紅底色與角色色彩延續整個項目的親切語氣，而較少的文字讓手機畫面保留呼吸空間。",
-            "en": "The theme and red ribbon sit at the top, followed by the question and then the character-led options. A pink background and the established character colours maintain the approachable tone, while concise copy preserves breathing space on a phone screen."
-          },
-          "images": [
-            {
-              "file": "rrc-ig-story.webp",
-              "caption": {
-                "zh": "IG Story 完成稿 / 從實習總結中提取的獨立原圖",
-                "en": "Final IG Story artwork / Original embedded image extracted from the internship summary"
-              }
+              },
+              "display": "compact"
             }
           ]
         }
@@ -546,29 +557,10 @@ window.RRC_CASEFILE = {
         "en": "Building a larger message from the red ribbon."
       },
       "intro": {
-        "zh": "這部分把人物、紅絲帶和象徵性形態延伸成海報。相較單張的細節閱讀，海報需要先建立遠看時的焦點，再讓觀眾靠近閱讀主題、日期與機構資訊。",
-        "en": "This work extends the people, red ribbon and symbolic forms into posters. Compared with the close reading of a leaflet, a poster needs a clear focal point at a distance before inviting the viewer to read the theme, date and organisational details."
+        "zh": "這部分集中呈現燈塔與橋樑的世界愛滋病日海報：以重複的紅絲帶組成象徵性形態，再延伸為直式與橫式版面。相較單張的細節閱讀，海報先建立遠看時的焦點，再引導觀眾閱讀主題、日期與機構資訊。",
+        "en": "This section brings together the lighthouse and bridge World AIDS Day posters. Repeated red ribbons build the symbolic forms, which extend into portrait and landscape layouts. Compared with close reading of a leaflet, these posters establish a focal point at a distance before leading viewers to the theme, date and organisational details."
       },
       "blocks": [
-        {
-          "title": {
-            "zh": "人物群像 / 把不同的人連在一起。",
-            "en": "A community portrait / Connecting different people."
-          },
-          "text": {
-            "zh": "人物群像被放進較大的紅絲帶形態之中，將個別角色組成一個整體。較集中的人物密度與上方的標題形成兩個清楚層次：先看見人，再閱讀主題。這也把多語言受眾插畫與活動物料連起來。",
-            "en": "The character ensemble sits within a larger red-ribbon form, bringing the individual figures into one composition. The concentrated group and the heading above create two levels of attention: people first, then the theme. It also connects the multilingual illustrations to campaign materials."
-          },
-          "images": [
-            {
-              "file": "rrc-wad-community.webp",
-              "caption": {
-                "zh": "世界愛滋病日 / 人物群像海報",
-                "en": "World AIDS Day / Community portrait poster"
-              }
-            }
-          ]
-        },
         {
           "title": {
             "zh": "燈塔與橋樑 / 用重複圖形建立象徵。",
@@ -598,7 +590,8 @@ window.RRC_CASEFILE = {
               "caption": {
                 "zh": "同一主題的橫式版面延展",
                 "en": "Landscape adaptation of the same theme"
-              }
+              },
+              "display": "small"
             }
           ]
         }
@@ -760,10 +753,6 @@ window.RRC_CASEFILE = {
       3200,
       1800
     ],
-    "rrc-hiv-test-zh.webp": [
-      2363,
-      1241
-    ],
     "rrc-hiv-test-en.webp": [
       2363,
       1242
@@ -796,13 +785,17 @@ window.RRC_CASEFILE = {
       367,
       316
     ],
-    "rrc-ig-story.webp": [
-      669,
-      1192
-    ],
     "rrc-wad-landscape.webp": [
       840,
       303
+    ],
+    "rrc-hiv-test-zh-revised.webp": [
+      4725,
+      2481
     ]
+  },
+  "dossier": {
+    "pages": 27,
+    "sizeMB": 24
   }
 };

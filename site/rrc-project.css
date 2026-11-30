@@ -60,7 +60,6 @@ body.rrc-active .lightbox-close{color:#283329;background:#f7f4e9e8}
 #rrc-multilingual .rrc-figure:first-child{flex-basis:100%}
 #rrc-multilingual .rrc-figure.rrc-portrait{flex-basis:24%;margin:0;max-width:30%}
 #rrc-packaging .rrc-block:last-child .rrc-figure{flex-basis:100%}
-#rrc-social .rrc-figure{max-width:420px;margin-inline:auto}
 #rrc-posters .rrc-block:first-of-type .rrc-figure{max-width:580px}
 .rrc-process{padding:95px 0 35px}
 .rrc-process-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
@@ -85,3 +84,17 @@ body.rrc-active .lightbox-close{color:#283329;background:#f7f4e9e8}
  .rrc-process{padding-top:65px}.rrc-process-steps{grid-template-columns:1fr;gap:25px}.rrc-process-steps article{display:grid;grid-template-columns:28px 1fr;gap:0 17px}.rrc-process-steps span{grid-row:1/3;margin-top:4px}.rrc-process-steps h3{font-size:21px;margin:0 0 10px}.rrc-process-steps p{font-size:14px;margin:0}.rrc-closing{margin-top:50px}.rrc-closing>p:last-child{font-size:21px;line-height:1.9}.rrc-download{display:block;padding:34px 0}.rrc-download h2{font-size:26px}.rrc-download>a{width:max-content;margin-top:18px}.rrc-end{font-size:28px;padding:45px 0 60px}
 }
 @media(prefers-reduced-motion:reduce){.rrc-detail{animation:none}.rrc-figure .image-zoom>span{transition:none}}
+.rrc-figures{justify-content:center}
+.rrc-figure.rrc-compact{flex:0 1 900px;max-width:min(100%,900px);margin-inline:auto}
+.rrc-figure.rrc-small{flex:0 1 680px;max-width:min(100%,680px);margin-inline:auto}
+.rrc-figure.rrc-narrow{flex:0 1 310px;max-width:min(100%,310px);margin-inline:auto}
+#rrc-web .rrc-figure.rrc-narrow,#rrc-leaflets .rrc-figure.rrc-narrow{flex-basis:310px;max-width:min(100%,310px)}
+#rrc-ip .character-sheet .rrc-figure{flex:0 1 880px;max-width:min(100%,880px);margin-inline:auto}
+#rrc-multilingual .community-poster .rrc-figure{flex:0 1 460px;max-width:min(100%,460px);margin-inline:auto}
+.rrc-download .rrc-file-meta{font-size:11px;letter-spacing:.4px;color:#758368}
+@media(max-width:680px){
+ .rrc-figure.rrc-compact,.rrc-figure.rrc-small{flex-basis:100%;max-width:90%;margin-inline:auto}
+ .rrc-figure.rrc-narrow,#rrc-web .rrc-figure.rrc-narrow,#rrc-leaflets .rrc-figure.rrc-narrow{flex-basis:76%;max-width:76%}
+ #rrc-ip .character-sheet .rrc-figure{flex-basis:100%;max-width:100%}
+ #rrc-multilingual .community-poster .rrc-figure{flex-basis:88%;max-width:88%;margin-inline:auto}
+}
