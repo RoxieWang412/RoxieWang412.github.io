@@ -331,12 +331,43 @@ window.PORTFOLIO = {
             "整理十二种胶片相机类型与发展背景。",
             "从器材知识转向摄影文化与体验。",
             "问卷结果服务于课题设计，不将其视为普遍市场结论。"
+          ],
+          "layout": "history-research",
+          "images": [
+            {
+              "file": "history-primary-research.webp",
+              "caption": "Primary Research / 59 份問卷的分析 · 原簡報第 7 頁"
+            }
           ]
         },
         {
           "label": "03 / VISUAL LANGUAGE",
           "title": "从黑与橙红，走向更丰富的复古色彩。",
-          "text": "早期黑色与橙红色的组合较单一。参考七八十年代海报后，我扩大了配色，让相机形态本身成为主要视觉。标志与文字采用压缩感较强的字形，配合相机轮廓、镜头与胶片孔，建立系列感。"
+          "text": "早期黑色与橙红色的组合较单一。参考七八十年代海报后，我扩大了配色，让相机形态本身成为主要视觉。标志与文字采用压缩感较强的字形，配合相机轮廓、镜头与胶片孔，建立系列感。",
+          "layout": "history-development",
+          "images": [
+            {
+              "file": "history-poster-development.webp",
+              "caption": "海報發展 / 黑色與橙紅色的早期測試"
+            },
+            {
+              "file": "history-ticket-development.webp",
+              "caption": "門票發展 / 相機、字體與版面的測試"
+            },
+            {
+              "file": "history-icons-development.webp",
+              "caption": "Icon 發展 / 相機輪廓的造型測試"
+            },
+            {
+              "file": "history-camera-family.webp",
+              "caption": "完成圖形 / 相機造型與復古配色"
+            }
+          ],
+          "points": [
+            "海報：以膠片的透視線條組織相機與標題。",
+            "門票：比較相機圖形、展覽名稱與資訊的排列。",
+            "圖標：先測試統一輪廓，再延伸復古配色。"
+          ]
         },
         {
           "label": "04 / CAMERA TICKET",
@@ -382,8 +413,13 @@ window.PORTFOLIO = {
             {
               "file": "original-34.webp",
               "caption": "明信片细节：不同器材与同一套边框"
+            },
+            {
+              "file": "history-postcard-detail.webp",
+              "caption": "明信片細節 / 雙鏡頭相機與連續膠片邊框"
             }
-          ]
+          ],
+          "layout": "history-postcards"
         },
         {
           "label": "07 / REFLECTION",

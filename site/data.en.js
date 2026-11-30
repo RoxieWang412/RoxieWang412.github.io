@@ -331,12 +331,43 @@ window.PORTFOLIO = {
             "Research twelve types of film camera and their development.",
             "Move from equipment knowledge towards photography culture and experience.",
             "Use questionnaire findings to inform the coursework, rather than as general market conclusions."
+          ],
+          "layout": "history-research",
+          "images": [
+            {
+              "file": "history-primary-research.webp",
+              "caption": "Primary Research / Analysis of 59 questionnaires · Source presentation, slide 7"
+            }
           ]
         },
         {
           "label": "03 / VISUAL LANGUAGE",
           "title": "From black and orange-red to a richer retro palette.",
-          "text": "The early black and orange-red palette felt limited. Posters from the 1970s and 1980s inspired a broader palette, with camera forms becoming the main visual. Condensed lettering works with camera silhouettes, lenses and film perforations to connect the series."
+          "text": "The early black and orange-red palette felt limited. Posters from the 1970s and 1980s inspired a broader palette, with camera forms becoming the main visual. Condensed lettering works with camera silhouettes, lenses and film perforations to connect the series.",
+          "layout": "history-development",
+          "images": [
+            {
+              "file": "history-poster-development.webp",
+              "caption": "Poster development / Early black and orange-red study"
+            },
+            {
+              "file": "history-ticket-development.webp",
+              "caption": "Ticket development / Camera, type and layout studies"
+            },
+            {
+              "file": "history-icons-development.webp",
+              "caption": "Icon development / Camera silhouette studies"
+            },
+            {
+              "file": "history-camera-family.webp",
+              "caption": "Developed graphics / Camera forms and retro colour palette"
+            }
+          ],
+          "points": [
+            "Poster: film-strip perspective lines organise the cameras and headline.",
+            "Ticket: compare arrangements of camera graphics, exhibition name and information.",
+            "Icons: test a consistent silhouette before extending the retro palette."
+          ]
         },
         {
           "label": "04 / CAMERA TICKET",
@@ -382,8 +413,13 @@ window.PORTFOLIO = {
             {
               "file": "original-34.webp",
               "caption": "Postcard detail / Different cameras within a shared border"
+            },
+            {
+              "file": "history-postcard-detail.webp",
+              "caption": "Postcard detail / Twin-lens cameras and a continuous film border"
             }
-          ]
+          ],
+          "layout": "history-postcards"
         },
         {
           "label": "07 / REFLECTION",
