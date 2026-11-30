@@ -218,17 +218,17 @@ window.RRC_CASEFILE = {
           "layout": "pictogram-study",
           "images": [
             {
-              "file": "rrc-test-icons.webp",
-              "caption": {
-                "zh": "人物與紅絲帶的圖標語彙",
-                "en": "A pictogram vocabulary combining people and the red ribbon"
-              }
-            },
-            {
               "file": "rrc-test-icons-development.webp",
               "caption": {
                 "zh": "人物與紅絲帶 / 圖標發展過程",
                 "en": "People and the red ribbon / Pictogram development study"
+              }
+            },
+            {
+              "file": "rrc-test-icons.webp",
+              "caption": {
+                "zh": "人物與紅絲帶的圖標語彙",
+                "en": "A pictogram vocabulary combining people and the red ribbon"
               }
             }
           ]

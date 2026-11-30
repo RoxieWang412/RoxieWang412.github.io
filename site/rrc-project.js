@@ -8,7 +8,7 @@
     const lang = window.ROXIE_LANGUAGE === 'en' ? 'en' : 'zh';
     const t = value => typeof value === 'string' ? value : value?.[lang] || '';
     const data = window.RRC_CASEFILE;
-    const dossierURL = 'assets/rrc-design-dossier.pdf?v=20261201-r4';
+    const dossierURL = 'assets/rrc-design-dossier.pdf?v=20261201-r5';
     const processNumber = String(data.sections.length + 2).padStart(2,'0');
     const fileMeta = data.dossier ? `${data.dossier.pages} ${lang==='en'?'pages':'頁'} · ${lang==='en'?'Approximately':'約'} ${data.dossier.sizeMB} MB` : '';
     const subtitle = lang === 'zh' ? escape(t(data.subtitle)).replace('，','，<br>') : escape(t(data.subtitle));
