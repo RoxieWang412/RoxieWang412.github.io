@@ -197,6 +197,27 @@ window.RRC_CASEFILE = {
               }
             },
             {
+              "file": "rrc-test-u.webp",
+              "caption": {
+                "zh": "U=U 的視覺組合",
+                "en": "Visual construction of the U=U graphic"
+              },
+              "display": "compact"
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "HIV 檢測圖標 / 從人物輪廓到紅絲帶語彙",
+            "en": "HIV testing pictograms / From human silhouettes to a ribbon vocabulary"
+          },
+          "text": {
+            "zh": "以簡化的人物輪廓為起點，測試紅絲帶疊加於身體，以及融入人物負形的方式。發展過程保留不同輪廓與比例的比較；延伸圖標則使用一致的造型和紫色系，組合人物、群體與服務相關圖形，讓整套視覺語彙保持連貫。",
+            "en": "Starting with simplified human silhouettes, the studies test a red ribbon overlaid on the body and integrated into its negative space. The development sheet compares contours and proportions. The extended pictogram set uses consistent shapes and a purple palette across people, groups and service-related graphics, keeping the visual vocabulary connected."
+          },
+          "layout": "pictogram-study",
+          "images": [
+            {
               "file": "rrc-test-icons.webp",
               "caption": {
                 "zh": "人物與紅絲帶的圖標語彙",
@@ -204,12 +225,11 @@ window.RRC_CASEFILE = {
               }
             },
             {
-              "file": "rrc-test-u.webp",
+              "file": "rrc-test-icons-development.webp",
               "caption": {
-                "zh": "U=U 的視覺組合",
-                "en": "Visual construction of the U=U graphic"
-              },
-              "display": "compact"
+                "zh": "人物與紅絲帶 / 圖標發展過程",
+                "en": "People and the red ribbon / Pictogram development study"
+              }
             }
           ]
         },
@@ -812,6 +832,10 @@ window.RRC_CASEFILE = {
     "rrc-tpc-en-r3.webp": [
       4726,
       2482
+    ],
+    "rrc-test-icons-development.webp": [
+      5560,
+      6848
     ]
   }
 };
