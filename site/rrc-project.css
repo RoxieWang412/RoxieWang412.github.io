@@ -98,3 +98,18 @@ body.rrc-active .lightbox-close{color:#283329;background:#f7f4e9e8}
  #rrc-ip .character-sheet .rrc-figure{flex-basis:100%;max-width:100%}
  #rrc-multilingual .community-poster .rrc-figure{flex-basis:88%;max-width:88%;margin-inline:auto}
 }
+#rrc-web .rrc-figure.rrc-calendar{flex:0 1 560px;max-width:min(100%,560px);margin-inline:auto}
+#rrc-multilingual .ensemble-sheet .rrc-figure{flex:0 1 980px;max-width:min(100%,980px);margin-inline:auto}
+.quote-illustrations .rrc-figures{display:grid;grid-template-columns:.9fr .95fr 1.65fr;gap:30px;align-items:start}
+#rrc-multilingual .quote-illustrations .rrc-figure{display:flex;flex-direction:column;max-width:100%;width:100%;margin:0}
+.rrc-quote{margin:0 0 22px;min-height:112px;font-size:16px;line-height:1.7;font-weight:500;color:#29342a;letter-spacing:0}
+#rrc-multilingual .quote-illustrations .image-zoom{height:400px;display:flex;justify-content:center;align-items:flex-end}
+#rrc-multilingual .quote-illustrations .image-zoom img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+@media(max-width:680px){
+ #rrc-web .rrc-figure.rrc-calendar{flex-basis:100%;max-width:100%}
+ #rrc-multilingual .ensemble-sheet .rrc-figure{flex-basis:100%;max-width:100%}
+ .quote-illustrations .rrc-figures{grid-template-columns:1fr;gap:42px}
+ .rrc-quote{min-height:0;font-size:16px;margin-bottom:20px;line-height:1.8}
+ #rrc-multilingual .quote-illustrations .image-zoom{height:auto}
+ #rrc-multilingual .quote-illustrations .image-zoom img{max-width:100%;max-height:360px}
+}

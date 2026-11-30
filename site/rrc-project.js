@@ -8,7 +8,7 @@
     const lang = window.ROXIE_LANGUAGE === 'en' ? 'en' : 'zh';
     const t = value => typeof value === 'string' ? value : value?.[lang] || '';
     const data = window.RRC_CASEFILE;
-    const dossierURL = 'assets/rrc-design-dossier.pdf?v=20261130-r2';
+    const dossierURL = 'assets/rrc-design-dossier.pdf?v=20261130-r3';
     const processNumber = String(data.sections.length + 2).padStart(2,'0');
     const fileMeta = data.dossier ? `${data.dossier.pages} ${lang==='en'?'pages':'頁'} · ${lang==='en'?'Approximately':'約'} ${data.dossier.sizeMB} MB` : '';
     const subtitle = lang === 'zh' ? escape(t(data.subtitle)).replace('，','，<br>') : escape(t(data.subtitle));
@@ -30,8 +30,9 @@
     const figure = image => {
       const size = data.dimensions[image.file];
       const ratio = size[0] / size[1];
-      const display = ['compact','small','narrow'].includes(image.display) ? 'rrc-'+image.display : '';
-      return `<figure class="rrc-figure ${display} ${ratio < .85 ? 'rrc-portrait' : ratio > 2.3 ? 'rrc-strip' : ''}"><button class="image-zoom" data-zoom="${escape(image.file)}" aria-label="${escape(words.figure+t(image.caption))}"><img src="assets/${escape(image.file)}" width="${size[0]}" height="${size[1]}" alt="${escape(t(image.caption))}" loading="lazy" decoding="async"><span>${words.view}</span></button><figcaption>${escape(t(image.caption))}</figcaption></figure>`;
+      const display = ['compact','small','narrow','calendar','ensemble'].includes(image.display) ? 'rrc-'+image.display : '';
+      const quote = image.quote ? `<blockquote class="rrc-quote" lang="en">“${escape(image.quote)}”</blockquote>` : '';
+      return `<figure class="rrc-figure ${display} ${ratio < .85 ? 'rrc-portrait' : ratio > 2.3 ? 'rrc-strip' : ''}">${quote}<button class="image-zoom" data-zoom="${escape(image.file)}" aria-label="${escape(words.figure+t(image.caption))}"><img src="assets/${escape(image.file)}" width="${size[0]}" height="${size[1]}" alt="${escape(t(image.caption))}" loading="lazy" decoding="async"><span>${words.view}</span></button><figcaption>${escape(t(image.caption))}</figcaption></figure>`;
     };
     const main = document.querySelector('main');
     document.body.classList.add('rrc-active');

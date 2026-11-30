@@ -175,7 +175,7 @@ window.RRC_CASEFILE = {
           ],
           "images": [
             {
-              "file": "rrc-hiv-test-zh-revised.webp",
+              "file": "rrc-hiv-test-zh-r3.webp",
               "caption": {
                 "zh": "HIV 檢測單張 / 中文完成版",
                 "en": "HIV testing leaflet / Final Chinese artwork"
@@ -284,14 +284,14 @@ window.RRC_CASEFILE = {
           },
           "images": [
             {
-              "file": "rrc-tpc-zh.webp",
+              "file": "rrc-tpc-zh-r3.webp",
               "caption": {
                 "zh": "治療預防診所單張 / 中文完成版",
                 "en": "Therapeutic Prevention Clinic leaflet / Final Chinese artwork"
               }
             },
             {
-              "file": "rrc-tpc-en.webp",
+              "file": "rrc-tpc-en-r3.webp",
               "caption": {
                 "zh": "治療預防診所單張 / 英文完成版",
                 "en": "Therapeutic Prevention Clinic leaflet / Final English artwork"
@@ -364,7 +364,7 @@ window.RRC_CASEFILE = {
                 "zh": "圖標放入網頁日曆的應用效果",
                 "en": "Calendar mockup showing the icons in context"
               },
-              "display": "narrow"
+              "display": "calendar"
             }
           ]
         }
@@ -387,13 +387,14 @@ window.RRC_CASEFILE = {
       "blocks": [
         {
           "title": {
-            "zh": "人物群像與情境圖形。",
-            "en": "A character ensemble and contextual illustrations."
+            "zh": "多語言健康推廣 / 人物群像",
+            "en": "Multilingual health promotion / Character ensemble"
           },
           "text": {
-            "zh": "我把單個人物、對話手勢及群像分開處理，使圖形可以配合不同長度和語言的文字重新排列。人物的正面姿態建立直接的觀看關係，較簡化的表情則讓重點留在訊息與內容分區。群像也延伸到世界愛滋病日的海報，建立跨物料的連續性。",
-            "en": "Individual figures, conversational gestures and group compositions are developed as separate elements, allowing them to be rearranged around different copy lengths and languages. Front-facing poses establish a direct relationship with the viewer, while restrained expressions keep attention on the message. The ensemble also extends into a World AIDS Day poster, connecting the materials."
+            "zh": "人物群像在這裡獨立呈現。不同服飾、髮型與色彩建立角色的差異，共通的比例及扁平畫法則把它們連成同一套視覺系統，亦為後面的社區肖像海報提供人物基礎。",
+            "en": "The character ensemble is presented on its own. Clothing, hairstyles and colour distinguish the figures, while shared proportions and a flat illustration style connect them as one system. The ensemble also provides the characters for the community portrait poster."
           },
+          "layout": "ensemble-sheet",
           "images": [
             {
               "file": "rrc-people.webp",
@@ -401,21 +402,36 @@ window.RRC_CASEFILE = {
                 "zh": "多語言健康推廣 / 人物群像原圖",
                 "en": "Multilingual health promotion / Original character ensemble"
               },
-              "display": "compact"
-            },
+              "display": "ensemble"
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "文案與角色的協同表達",
+            "en": "Copy and character working together"
+          },
+          "text": {
+            "zh": "把防護、傳播情境與風險提示三個主題的原有文案，分別搭配資訊氣泡、對話手勢與多人情境圖形。短句置於角色上方，讓文字先建立主題，再由人物的表情、動作和情境補充視覺線索。三組構圖並列，保留各自清晰的閱讀範圍。",
+            "en": "The supplied campaign copy covers protection, transmission contexts and risk awareness. Information bubbles, conversational gestures and group scenes give each message a distinct visual treatment. Short quotes introduce the topic above each character, while expressions, poses and contextual graphics provide supporting cues. The three compositions sit side by side with clear reading space around each pairing."
+          },
+          "layout": "quote-illustrations",
+          "images": [
             {
               "file": "rrc-people-information.webp",
               "caption": {
                 "zh": "人物與資訊提示圖形",
                 "en": "Character with information cues"
-              }
+              },
+              "quote": "Smart protection helps everyone"
             },
             {
               "file": "rrc-people-conversation.webp",
               "caption": {
                 "zh": "以手勢建立對話感的人物圖形",
                 "en": "A conversational character gesture"
-              }
+              },
+              "quote": "HIV can be transmitted through certain forms of close contact, including oral activity"
             },
             {
               "file": "rrc-people-scenes.webp",
@@ -423,7 +439,7 @@ window.RRC_CASEFILE = {
                 "zh": "人物與不同訊息情境的圖形組合",
                 "en": "Characters combined with contextual message graphics"
               },
-              "display": "compact"
+              "quote": "Engaging in intimate relationships with several partners may increase exposure to health risks like HIV."
             }
           ]
         },
@@ -644,6 +660,10 @@ window.RRC_CASEFILE = {
     "zh": "這次實習讓我把圖形創作與實際資訊任務連在一起：既要讓作品有辨識度，也要讓讀者知道先看甚麼、去哪裡找資料。原創 IP、單張、包裝與數碼圖形，都是在不同尺度上處理同一件事——讓訊息更清楚，也更容易被接近。",
     "en": "The internship connected graphic creation with practical information tasks: a piece needs a recognisable character, but readers also need to know what to look at first and where to find information. The original IP, leaflets, packs and digital graphics address the same design concern at different scales—making a message clearer and more approachable."
   },
+  "dossier": {
+    "pages": 27,
+    "sizeMB": 25
+  },
   "dimensions": {
     "rrc-ip-development.webp": [
       1839,
@@ -773,14 +793,6 @@ window.RRC_CASEFILE = {
       2364,
       1241
     ],
-    "rrc-tpc-zh.webp": [
-      2364,
-      1241
-    ],
-    "rrc-tpc-en.webp": [
-      2363,
-      1241
-    ],
     "rrc-cover.png": [
       367,
       316
@@ -789,13 +801,17 @@ window.RRC_CASEFILE = {
       840,
       303
     ],
-    "rrc-hiv-test-zh-revised.webp": [
+    "rrc-hiv-test-zh-r3.webp": [
       4725,
       2481
+    ],
+    "rrc-tpc-zh-r3.webp": [
+      4726,
+      2481
+    ],
+    "rrc-tpc-en-r3.webp": [
+      4726,
+      2482
     ]
-  },
-  "dossier": {
-    "pages": 27,
-    "sizeMB": 24
   }
 };
