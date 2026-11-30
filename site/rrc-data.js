@@ -386,7 +386,8 @@ window.RRC_CASEFILE = {
               },
               "display": "calendar"
             }
-          ]
+          ],
+          "layout": "calendar-layout"
         }
       ]
     },
@@ -524,7 +525,8 @@ window.RRC_CASEFILE = {
                 "en": "Condom pack / Reverse information layout"
               }
             }
-          ]
+          ],
+          "layout": "pack-artwork"
         },
         {
           "title": {
@@ -550,7 +552,8 @@ window.RRC_CASEFILE = {
                 "en": "Lubricant pack / Reverse information layout"
               }
             }
-          ]
+          ],
+          "layout": "pack-artwork"
         },
         {
           "title": {
@@ -578,7 +581,8 @@ window.RRC_CASEFILE = {
               },
               "display": "compact"
             }
-          ]
+          ],
+          "layout": "pack-mockups"
         }
       ]
     },
@@ -681,7 +685,7 @@ window.RRC_CASEFILE = {
     "en": "The internship connected graphic creation with practical information tasks: a piece needs a recognisable character, but readers also need to know what to look at first and where to find information. The original IP, leaflets, packs and digital graphics address the same design concern at different scales—making a message clearer and more approachable."
   },
   "dossier": {
-    "pages": 27,
+    "pages": 26,
     "sizeMB": 25
   },
   "dimensions": {
