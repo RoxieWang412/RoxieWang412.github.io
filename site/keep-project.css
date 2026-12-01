@@ -6,7 +6,7 @@
 #main.project-keep .keep-identity .chapter-images{display:contents}
 #main.project-keep .keep-identity .chapter-images>figure{width:100%;min-width:0;margin:0}
 #main.project-keep .keep-identity .chapter-images>figure:first-child{grid-column:1;grid-row:2}
-#main.project-keep .keep-identity .chapter-images>figure:last-child{grid-column:2;grid-row:1 / span 2}
+#main.project-keep .keep-identity .chapter-images>figure:last-child{grid-column:2;grid-row:1 / span 2;width:85%;justify-self:center}
 #main.project-keep .keep-identity .image-zoom{width:100%;background:transparent;border:0;box-shadow:none}
 #main.project-keep .keep-identity .image-zoom img{width:100%;height:auto;max-height:none;min-height:0;padding:0;object-fit:contain}
 @media(max-width:680px){
@@ -14,5 +14,5 @@
  #main.project-keep .keep-identity{grid-template-columns:1fr;row-gap:26px}
  #main.project-keep .keep-identity .chapter-copy{grid-template-columns:1fr;gap:16px}
  #main.project-keep .keep-identity .chapter-images>figure:first-child{grid-column:1;grid-row:2}
- #main.project-keep .keep-identity .chapter-images>figure:last-child{grid-column:1;grid-row:3;width:85%;justify-self:center}
+ #main.project-keep .keep-identity .chapter-images>figure:last-child{grid-column:1;grid-row:3;width:72%;justify-self:center}
 }
