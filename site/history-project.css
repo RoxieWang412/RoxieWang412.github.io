@@ -26,12 +26,12 @@ body.history-active #main .history-development figure:nth-child(3){grid-column:2
 body.history-active #main .history-development .image-zoom img{width:100%;height:auto;max-height:none;min-height:0}
 body.history-active #main .history-family-slide{min-height:85svh;padding:55px 0 35px;margin-bottom:75px;display:flex;flex-direction:column;justify-content:center}
 body.history-active #main .history-family-slide .case-palette{display:block;margin:0 0 45px;padding:24px 0}
-body.history-active #main .history-family-slide .case-palette>span{display:block;color:#57462f;font-size:11px;margin-bottom:24px}
+body.history-active #main .history-family-slide .case-palette>span{display:block;color:#57462f;font-size:13px;margin-bottom:24px}
 body.history-active #main .history-family-slide .case-palette>div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
 body.history-active #main .history-family-slide .case-palette>div>span{display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-width:0}
 body.history-active #main .history-family-slide .case-palette i{width:100%;height:54px;border-radius:0;border:1px solid #796a4666}
-body.history-active #main .history-family-slide .case-palette b{font-size:11px;line-height:1.5}
-body.history-active #main .history-family-slide .case-palette small{font-size:10px}
+body.history-active #main .history-family-slide .case-palette b{font-size:13px;line-height:1.5}
+body.history-active #main .history-family-slide .case-palette small{font-size:12px}
 body.history-active #main .history-family-slide .chapter-images{display:block;width:100%}
 body.history-active #main .history-family-slide figure{width:100%;margin:0}
 body.history-active #main .history-family-slide .image-zoom img{width:100%;height:auto;max-height:none;min-height:0}
@@ -43,10 +43,29 @@ body.history-active #main .history-postcards .image-zoom img{width:100%;height:a
  body.history-active #main .history-family-slide{min-height:0;padding:25px 0;margin-bottom:40px}
  body.history-active #main .history-family-slide .case-palette>div{gap:10px}
  body.history-active #main .history-family-slide .case-palette i{height:40px}
- body.history-active #main .history-family-slide .case-palette b{font-size:9px}
- body.history-active #main .history-family-slide .case-palette small{font-size:8px}
+ body.history-active #main .history-family-slide .case-palette b{font-size:11px}
+ body.history-active #main .history-family-slide .case-palette small{font-size:10px}
  body.history-active #main .history-development .chapter-images{grid-template-columns:1fr;gap:28px}
  body.history-active #main .history-development figure:nth-child(n){grid-column:1;grid-row:auto;margin-top:0}
  body.history-active #main .history-development figure:first-child{max-width:85%;justify-self:center}
  body.history-active #main .history-postcards .chapter-images{grid-template-columns:1fr;gap:28px}
+}
+body.history-active #main .project-topline,body.history-active #main .back-link,body.history-active #main .eyebrow{font-size:12px;line-height:1.7}
+body.history-active #main .project-heading>p:last-child{font-size:18px;line-height:1.9}
+body.history-active #main .project-summary p,body.history-active #main .chapter-copy p{font-size:16px;line-height:1.95}
+body.history-active #main .project-summary small{font-size:13px;line-height:1.9}
+body.history-active #main .case-narrative-title>span,body.history-active #main .chapter-copy>div>span{font-size:12px;line-height:1.7;letter-spacing:1px}
+body.history-active #main .case-narrative-title>p{font-size:13px;line-height:1.8;letter-spacing:1px}
+body.history-active #main .chapter-copy h3{font-size:26px;line-height:1.6}
+body.history-active #main .chapter-copy ul{font-size:15px;line-height:1.9;padding-left:21px}
+body.history-active #main figcaption,body.history-active #main .chapter-images figcaption{font-size:13px;line-height:1.8;letter-spacing:.1px}
+body.history-active #main .detail-end>span{font-size:12px;line-height:1.7}
+@media(max-width:680px){
+ body.history-active #main .project-topline{font-size:11px;gap:12px;flex-wrap:wrap}
+ body.history-active #main .project-heading>p:last-child{font-size:16px}
+ body.history-active #main .project-summary p,body.history-active #main .chapter-copy p{font-size:15px;line-height:1.95}
+ body.history-active #main .project-summary small{font-size:13px}
+ body.history-active #main .chapter-copy h3{font-size:24px;line-height:1.6}
+ body.history-active #main .chapter-copy ul{font-size:14px;line-height:1.9}
+ body.history-active #main figcaption,body.history-active #main .chapter-images figcaption{font-size:12px}
 }
