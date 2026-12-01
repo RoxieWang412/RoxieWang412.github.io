@@ -514,7 +514,8 @@ window.PORTFOLIO = {
               "file": "original-62.webp",
               "caption": "标志在名片正反面的延展"
             }
-          ]
+          ],
+          "layout": "keep-identity"
         },
         {
           "label": "03 / POSTER",
@@ -1003,14 +1004,14 @@ window.PORTFOLIO = {
       "category": "design",
       "label": "Postcard / Hong Kong culture",
       "note": "以明信片記錄香港傳統節慶中的視覺記憶。",
-      "image": "original-76.webp",
+      "image": "original-75.webp",
       "year": "2022 · 插画明信片课程项目",
       "description": "以香港传统节庆文化为主题，将长洲太平清醮、大坑舞火龙与盂兰胜会转化为明信片。文字并不只作为说明，而是进入节日物件与画面之中，让图像、名称与仪式记忆结合。",
       "role": "个人课程项目 / 文化观察、构图草稿、插画、正反面版式与明信片设计",
       "group": "design",
       "gallery": [
-        "original-76.webp",
         "original-75.webp",
+        "original-76.webp",
         "original-81.webp"
       ],
       "extra": "",
@@ -1023,12 +1024,8 @@ window.PORTFOLIO = {
         {
           "label": "02 / THREE FESTIVALS",
           "title": "从三个节庆，提取可以被记住的符号。",
-          "text": "太平清醮以包山与平安寓意为核心；舞火龙以火龙与龙珠组织动态；盂兰胜会则以戏棚与演出场景表现节日活动。每张都保留自己的气氛，也共享插画与文字融合的方式。",
+          "text": "中秋的大坑舞火龙以火龙与龙珠组织动态；盂兰胜会以戏棚与演出场景表现节日活动；长洲太平清醮则以包山与平安寓意为核心。每张都保留自己的气氛，也共享插画与文字融合的方式。",
           "images": [
-            {
-              "file": "source-festival-32.webp",
-              "caption": "太平清醮：包山与文字位置的草图"
-            },
             {
               "file": "source-festival-36.webp",
               "caption": "舞火龙：以龙身与龙珠组织画面"
@@ -1036,6 +1033,10 @@ window.PORTFOLIO = {
             {
               "file": "source-festival-41.webp",
               "caption": "盂兰胜会：戏棚与观众的构图草图"
+            },
+            {
+              "file": "source-festival-32.webp",
+              "caption": "太平清醮：包山与文字位置的草图"
             }
           ]
         },
@@ -1045,29 +1046,29 @@ window.PORTFOLIO = {
           "text": "背面保留书写与邮寄的功能，再以正面没有出现的物件、符号和轮廓延续主题。它们不是另一个独立设计，而是同一段节日记忆的另一面。",
           "images": [
             {
+              "file": "original-78.webp",
+              "caption": "舞火龙：背面延续节日名称与色调"
+            },
+            {
               "file": "original-71.webp",
               "caption": "盂兰胜会：留白、邮寄功能与主题符号"
             },
             {
               "file": "original-74.webp",
               "caption": "太平清醮：背面文字与平安寓意"
-            },
-            {
-              "file": "original-78.webp",
-              "caption": "舞火龙：背面延续节日名称与色调"
             }
           ]
         }
       ],
       "galleryCaptions": [
-        "盂兰胜会 / 原始明信片插画",
         "大坑舞火龙 / 原始明信片插画",
+        "盂兰胜会 / 原始明信片插画",
         "太平清醮 / 原始明信片插画"
       ],
       "designTypes": [
         "插画设计"
       ],
-      "coverRatio": 1.332526
+      "coverRatio": 1.332564
     },
     {
       "id": "livelihood",

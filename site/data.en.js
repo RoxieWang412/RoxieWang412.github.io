@@ -514,7 +514,8 @@ window.PORTFOLIO = {
               "file": "original-62.webp",
               "caption": "Identity application / Front and back of the business card"
             }
-          ]
+          ],
+          "layout": "keep-identity"
         },
         {
           "label": "03 / POSTER",
@@ -1003,14 +1004,14 @@ window.PORTFOLIO = {
       "category": "design",
       "label": "Postcard / Hong Kong culture",
       "note": "Postcards of visual memories from Hong Kong’s traditional festivals.",
-      "image": "original-76.webp",
+      "image": "original-75.webp",
       "year": "2022 · Illustrated postcard course project",
       "description": "A postcard series inspired by Hong Kong’s traditional festival culture: the Cheung Chau Bun Festival, the Tai Hang Fire Dragon Dance and the Yu Lan Festival. Festival names become part of the objects and scenes, bringing words, images and memories of the rituals together.",
       "role": "Individual course project / Cultural observation, composition sketches, illustration, front-and-back layouts and postcard design",
       "group": "design",
       "gallery": [
-        "original-76.webp",
         "original-75.webp",
+        "original-76.webp",
         "original-81.webp"
       ],
       "extra": "",
@@ -1023,12 +1024,8 @@ window.PORTFOLIO = {
         {
           "label": "02 / THREE FESTIVALS",
           "title": "Find memorable symbols within three festivals.",
-          "text": "The Bun Festival centres on bun towers and wishes for peace; the Fire Dragon Dance builds movement around the dragon and its pearl; the Yu Lan Festival is represented through a temporary theatre and its performances. Each postcard retains a distinct atmosphere while sharing the integration of illustration and lettering.",
+          "text": "The Mid-Autumn Fire Dragon Dance builds movement around the dragon and its pearl; the Yu Lan Festival is represented through a temporary theatre and its performances; the Cheung Chau Bun Festival centres on bun towers and wishes for peace. Each postcard retains a distinct atmosphere while sharing the integration of illustration and lettering.",
           "images": [
-            {
-              "file": "source-festival-32.webp",
-              "caption": "Bun Festival: sketch of the bun tower and lettering placement"
-            },
             {
               "file": "source-festival-36.webp",
               "caption": "Fire Dragon Dance: composing with the dragon’s body and pearl"
@@ -1036,6 +1033,10 @@ window.PORTFOLIO = {
             {
               "file": "source-festival-41.webp",
               "caption": "Yu Lan Festival: composition sketch of the theatre and audience"
+            },
+            {
+              "file": "source-festival-32.webp",
+              "caption": "Bun Festival: sketch of the bun tower and lettering placement"
             }
           ]
         },
@@ -1045,29 +1046,29 @@ window.PORTFOLIO = {
           "text": "The reverse keeps space for writing and mailing, while extending the theme through objects, symbols and silhouettes absent from the front. It becomes another side of the same festival memory.",
           "images": [
             {
+              "file": "original-78.webp",
+              "caption": "Fire Dragon Dance: carrying the name and palette onto the reverse"
+            },
+            {
               "file": "original-71.webp",
               "caption": "Yu Lan Festival: open space, mailing functions and thematic symbols"
             },
             {
               "file": "original-74.webp",
               "caption": "Bun Festival: reverse-side lettering and wishes for peace"
-            },
-            {
-              "file": "original-78.webp",
-              "caption": "Fire Dragon Dance: carrying the name and palette onto the reverse"
             }
           ]
         }
       ],
       "galleryCaptions": [
-        "Yu Lan Festival / Original postcard illustration",
         "Tai Hang Fire Dragon Dance / Original postcard illustration",
+        "Yu Lan Festival / Original postcard illustration",
         "Cheung Chau Bun Festival / Original postcard illustration"
       ],
       "designTypes": [
         "插画设计"
       ],
-      "coverRatio": 1.332526
+      "coverRatio": 1.332564
     },
     {
       "id": "livelihood",
