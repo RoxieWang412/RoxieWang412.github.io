@@ -305,16 +305,24 @@ window.PORTFOLIO = {
       "extra": "JCCAC、大馆与展览空间在课题中作为提案情境，并非已举办展览或官方合作。",
       "palette": [
         [
-          "Camera Black",
-          "#171515"
+          "復古橙紅",
+          "#e3501e"
         ],
         [
-          "Warm Yellow",
-          "#c6a15c"
+          "相機黑",
+          "#000000"
         ],
         [
-          "Retro Red",
-          "#93352d"
+          "酒紅",
+          "#77292b"
+        ],
+        [
+          "暖金黃",
+          "#dfaa52"
+        ],
+        [
+          "淡奶油黃",
+          "#e2d69b"
         ]
       ],
       "caseStudy": [
@@ -357,10 +365,6 @@ window.PORTFOLIO = {
             {
               "file": "history-icons-development.webp",
               "caption": "Icon 發展 / 相機輪廓的造型測試"
-            },
-            {
-              "file": "history-camera-family.webp",
-              "caption": "完成圖形 / 相機造型與復古配色"
             }
           ],
           "points": [
@@ -370,19 +374,37 @@ window.PORTFOLIO = {
           ]
         },
         {
-          "label": "04 / CAMERA TICKET",
-          "title": "一张票券，也是一种观看方式。",
-          "text": "将相机按键、镜头与机身文字转化为票券版面。镜头区域采用透明材质的概念，让观众拿起票券时，也能透过它观看周围；以下集中展示票券的原始图形与完整排版。",
-          "layout": "ticket-slide",
+          "label": "04 / COLOUR & FORM",
+          "title": "完成圖形 / 相機造型與復古配色",
+          "text": "六種相機造型延伸為同一套圖形語彙。配色從早期的橙紅與黑色，擴展為橙紅、黑、酒紅、暖金黃與淡奶油黃五色，透過機身、鏡頭與輪廓的不同組合，讓各款相機保有辨識度，也維持系列感。",
+          "layout": "history-family-slide",
+          "showPalette": true,
           "images": [
             {
-              "file": "original-32.webp",
-              "caption": "相机票券 / 原始图形与版面"
+              "file": "history-camera-family.webp",
+              "caption": "完成圖形 / 相機造型與復古配色"
             }
           ]
         },
         {
-          "label": "05 / FOLD & UNFOLD",
+          "label": "05 / CAMERA TICKET",
+          "title": "一張門票，也是一枚觀看世界的濾鏡。",
+          "text": "門票設計以透明膠片為材料，讓膠片本身帶有微微模糊的濾鏡效果。六款不同相機造型的門票，都在鏡頭位置保留可透視的膠片區域；觀眾可以拿起門票，透過這個帶有濾鏡的「鏡頭」觀看周圍，模擬 film camera 的朦朧成像感。門票因此既是入場憑證，也是一件能夠互動、體驗與帶走的紀念品。",
+          "layout": "ticket-slide",
+          "images": [
+            {
+              "file": "history-ticket-slide-21-hd.webp",
+              "caption": "相機造型門票 / 六款正反面設計與實物試作"
+            }
+          ],
+          "points": [
+            "材料：帶微模糊濾鏡效果的透明膠片。",
+            "互動：六款造型均可透過鏡頭位置觀看外界。",
+            "用途：入場憑證、觀看體驗與可帶走的紀念品。"
+          ]
+        },
+        {
+          "label": "06 / FOLD & UNFOLD",
           "title": "从一台折叠相机，展开一段摄影历史。",
           "text": "折页封面借鉴折叠相机的造型，以手风琴折把器材的结构转化为阅读动作。封面与展开版面放在一起，让人能同时理解外形、折叠方式，以及十二种相机类型与历史的阅读顺序。",
           "layout": "leaflet-slide",
@@ -398,7 +420,7 @@ window.PORTFOLIO = {
           ]
         },
         {
-          "label": "06 / MEMORY",
+          "label": "07 / MEMORY",
           "title": "带走一段胶片，也带走一个记忆点。",
           "text": "三张明信片连接后形成一段胶片，里面收录希望观众记住的早期相机。提案也包含模拟胶卷与滤镜的拍照装置，让人通过拍照感受胶片与滤镜的观看差异。",
           "images": [
@@ -422,7 +444,7 @@ window.PORTFOLIO = {
           "layout": "history-postcards"
         },
         {
-          "label": "07 / REFLECTION",
+          "label": "08 / REFLECTION",
           "title": "形式的趣味，要和材料一起验证。",
           "text": "提案过程显示，改变色彩能调整项目的亲近感；票券与折页的想法，则需要材料与结构测试才能成立。对我而言，推广设计不仅是让人看到，也要让人愿意拿起、展开和保留。"
         }
@@ -435,7 +457,8 @@ window.PORTFOLIO = {
         "品牌设计",
         "海报设计"
       ],
-      "coverRatio": 0.707108
+      "coverRatio": 0.707108,
+      "paletteInCaseStudy": true
     },
     {
       "id": "keep",

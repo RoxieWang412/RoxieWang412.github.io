@@ -7,7 +7,7 @@
       language: '選擇網站語言', close: '關閉 ×', closeLabel: '關閉放大圖片', lightbox: '放大觀看作品',
       description: 'Roxie Wang 的創作空間。探索視覺設計、AI 影像、互動裝置、攝影與繪畫。',
       loading: '正在載入作品…', error: '載入未完成，請重新整理頁面。',
-      data: 'data.js?v=20261201-h1', app: 'app.js?v=20261201-h1'
+      data: 'data.js?v=20261201-h2', app: 'app.js?v=20261201-h2'
     },
     en: {
       htmlLang: 'en', skip: 'Skip to content', home: 'Roxie Wang home', nav: 'Main navigation',
@@ -15,7 +15,7 @@
       language: 'Choose website language', close: 'Close ×', closeLabel: 'Close enlarged image', lightbox: 'View full-size artwork',
       description: 'The creative world of Roxie Wang. Explore visual design, AI moving image, interactive installations, photography and drawing.',
       loading: 'Loading selected work…', error: 'The page could not load. Please refresh and try again.',
-      data: 'data.en.js?v=20261201-h1', app: 'app.en.js?v=20261201-h1'
+      data: 'data.en.js?v=20261201-h2', app: 'app.en.js?v=20261201-h2'
     }
   };
   function readPreference() {

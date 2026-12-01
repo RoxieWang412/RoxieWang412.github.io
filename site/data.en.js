@@ -305,16 +305,24 @@ window.PORTFOLIO = {
       "extra": "JCCAC, Tai Kwun and exhibition spaces are proposal settings within the coursework. This was not a realised exhibition or an official collaboration.",
       "palette": [
         [
-          "Camera Black",
-          "#171515"
+          "Retro orange-red",
+          "#e3501e"
         ],
         [
-          "Warm Yellow",
-          "#c6a15c"
+          "Camera black",
+          "#000000"
         ],
         [
-          "Retro Red",
-          "#93352d"
+          "Burgundy",
+          "#77292b"
+        ],
+        [
+          "Warm gold",
+          "#dfaa52"
+        ],
+        [
+          "Pale cream",
+          "#e2d69b"
         ]
       ],
       "caseStudy": [
@@ -357,10 +365,6 @@ window.PORTFOLIO = {
             {
               "file": "history-icons-development.webp",
               "caption": "Icon development / Camera silhouette studies"
-            },
-            {
-              "file": "history-camera-family.webp",
-              "caption": "Developed graphics / Camera forms and retro colour palette"
             }
           ],
           "points": [
@@ -370,19 +374,37 @@ window.PORTFOLIO = {
           ]
         },
         {
-          "label": "04 / CAMERA TICKET",
-          "title": "A ticket can also be a way of seeing.",
-          "text": "Camera buttons, lenses and body lettering become elements of the ticket layout. A transparent lens area is proposed so visitors can look through the ticket at their surroundings. The images below bring together its original graphics and complete layout.",
-          "layout": "ticket-slide",
+          "label": "04 / COLOUR & FORM",
+          "title": "Developed graphics / Camera forms and retro colour palette",
+          "text": "Six camera forms share one graphic vocabulary. The early orange-red and black palette expands to five colours: orange-red, black, burgundy, warm gold and pale cream. Different combinations across bodies, lenses and outlines distinguish each camera while holding the series together.",
+          "layout": "history-family-slide",
+          "showPalette": true,
           "images": [
             {
-              "file": "original-32.webp",
-              "caption": "Camera ticket / Original graphics and layout"
+              "file": "history-camera-family.webp",
+              "caption": "Developed graphics / Camera forms and retro colour palette"
             }
           ]
         },
         {
-          "label": "05 / FOLD & UNFOLD",
+          "label": "05 / CAMERA TICKET",
+          "title": "A ticket, a viewing filter and a keepsake.",
+          "text": "The ticket is designed to use transparent film with a subtly blurred filter effect. Each of the six camera-shaped versions retains a see-through film area at the lens position. Visitors can lift the ticket and look at their surroundings through this filtered “lens”, evoking the softly blurred feel of a film camera. It serves as an admission pass, an interactive viewing object and a keepsake to take home.",
+          "layout": "ticket-slide",
+          "images": [
+            {
+              "file": "history-ticket-slide-21-hd.webp",
+              "caption": "Camera-shaped tickets / Six front-and-back designs and a physical prototype"
+            }
+          ],
+          "points": [
+            "Material: transparent film with a subtle blur filter.",
+            "Interaction: look through the lens area on all six camera forms.",
+            "Purpose: admission, a viewing experience and a take-home souvenir."
+          ]
+        },
+        {
+          "label": "06 / FOLD & UNFOLD",
           "title": "Unfold a folding camera into a history of photography.",
           "text": "The leaflet cover takes its form from a folding camera, using an accordion fold to turn the equipment’s structure into a reading gesture. Showing the cover beside the open leaflet reveals its shape, folding method and reading sequence through twelve camera types and their history.",
           "layout": "leaflet-slide",
@@ -398,7 +420,7 @@ window.PORTFOLIO = {
           ]
         },
         {
-          "label": "06 / MEMORY",
+          "label": "07 / MEMORY",
           "title": "Take away a strip of film, and something to remember.",
           "text": "Three postcards connect to form a strip of film featuring early cameras I wanted visitors to remember. The proposal also includes a photo installation simulating film and filters, inviting visitors to experience different ways of seeing through taking photographs.",
           "images": [
@@ -422,7 +444,7 @@ window.PORTFOLIO = {
           "layout": "history-postcards"
         },
         {
-          "label": "07 / REFLECTION",
+          "label": "08 / REFLECTION",
           "title": "An engaging form still needs testing through materials.",
           "text": "The proposal process showed how colour can make a project more approachable, while the ticket and leaflet concepts depend on material and structural tests. For me, promotional design should invite people to pick something up, unfold it and keep it, as well as notice it."
         }
@@ -435,7 +457,8 @@ window.PORTFOLIO = {
         "品牌设计",
         "海报设计"
       ],
-      "coverRatio": 0.707108
+      "coverRatio": 0.707108,
+      "paletteInCaseStudy": true
     },
     {
       "id": "keep",
