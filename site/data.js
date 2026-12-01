@@ -393,7 +393,7 @@ window.PORTFOLIO = {
           "layout": "ticket-slide",
           "images": [
             {
-              "file": "history-ticket-slide-21-hd.webp",
+              "file": "history-ticket-slide-21-hd-cropped.webp",
               "caption": "相機造型門票 / 六款正反面設計與實物試作"
             }
           ],

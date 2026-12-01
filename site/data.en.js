@@ -393,7 +393,7 @@ window.PORTFOLIO = {
           "layout": "ticket-slide",
           "images": [
             {
-              "file": "history-ticket-slide-21-hd.webp",
+              "file": "history-ticket-slide-21-hd-cropped.webp",
               "caption": "Camera-shaped tickets / Six front-and-back designs and a physical prototype"
             }
           ],
